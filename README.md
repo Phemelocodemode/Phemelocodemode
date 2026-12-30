@@ -6,7 +6,8 @@
 🧱 Before that, I built insurance data pipelines in Microsoft Fabric<br>
 🌱 Going deeper into data engineering<br>
 💬 Ask me why your two reports don't match<br>
-⚡ Fun fact: I walked into an office three times to pitch myself. The third time worked.
+⚡ Fun fact: I walked into an office three times to pitch myself. The third time worked.<br>
+📞 Call me: 063 313 6167
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-f0b65a?style=flat-square)](https://phemelosportfolio.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-f0b65a?style=flat-square)](https://www.linkedin.com/in/phemelo-sebopelo-a428712b2/) [![Email](https://img.shields.io/badge/Email-f0b65a?style=flat-square)](mailto:phemelosebopelo14@gmail.com)
 
