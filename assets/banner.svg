@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" role="img" aria-label="Phemelo Sebopelo. I turn messy data into answers.">
+<style>
+text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}
+.d{animation:tidy 11s ease-in-out infinite both}
+@keyframes tidy{0%,12%{transform:translate(var(--x),var(--y));opacity:.55}36%,86%{transform:none;opacity:1}100%{transform:translate(var(--x),var(--y));opacity:.55}}
+@media (prefers-reduced-motion:reduce){.d{animation:none}}
+</style>
+<rect width="880" height="240" rx="16" fill="#24352e"/>
+<text x="48" y="84" font-size="20" fill="#f0b65a">Hey, I'm</text>
+<text x="46" y="134" font-size="46" font-weight="700" fill="#f6f1e4">Phemelo Sebopelo</text>
+<text x="48" y="174" font-size="20" fill="#b9cfc2">I turn messy data into answers.</text>
+<circle class="d" cx="640" cy="204" r="6.5" fill="#8fb8a0" style="--x:151px;--y:-31px;animation-delay:0.00s"/>
+<circle class="d" cx="640" cy="186" r="6.5" fill="#8fb8a0" style="--x:158px;--y:-41px;animation-delay:0.04s"/>
+<circle class="d" cx="640" cy="168" r="6.5" fill="#8fb8a0" style="--x:180px;--y:12px;animation-delay:0.08s"/>
+<circle class="d" cx="667" cy="204" r="6.5" fill="#8fb8a0" style="--x:-10px;--y:-127px;animation-delay:0.12s"/>
+<circle class="d" cx="667" cy="186" r="6.5" fill="#8fb8a0" style="--x:155px;--y:-35px;animation-delay:0.16s"/>
+<circle class="d" cx="667" cy="168" r="6.5" fill="#8fb8a0" style="--x:-12px;--y:-114px;animation-delay:0.20s"/>
+<circle class="d" cx="667" cy="150" r="6.5" fill="#8fb8a0" style="--x:121px;--y:-43px;animation-delay:0.24s"/>
+<circle class="d" cx="667" cy="132" r="6.5" fill="#8fb8a0" style="--x:-35px;--y:-79px;animation-delay:0.28s"/>
+<circle class="d" cx="694" cy="204" r="6.5" fill="#8fb8a0" style="--x:141px;--y:3px;animation-delay:0.24s"/>
+<circle class="d" cx="694" cy="186" r="6.5" fill="#8fb8a0" style="--x:-113px;--y:-4px;animation-delay:0.28s"/>
+<circle class="d" cx="694" cy="168" r="6.5" fill="#8fb8a0" style="--x:68px;--y:-23px;animation-delay:0.32s"/>
+<circle class="d" cx="694" cy="150" r="6.5" fill="#8fb8a0" style="--x:-54px;--y:39px;animation-delay:0.36s"/>
+<circle class="d" cx="721" cy="204" r="6.5" fill="#8fb8a0" style="--x:-154px;--y:-39px;animation-delay:0.36s"/>
+<circle class="d" cx="721" cy="186" r="6.5" fill="#8fb8a0" style="--x:-129px;--y:-141px;animation-delay:0.40s"/>
+<circle class="d" cx="721" cy="168" r="6.5" fill="#8fb8a0" style="--x:-143px;--y:-90px;animation-delay:0.44s"/>
+<circle class="d" cx="721" cy="150" r="6.5" fill="#8fb8a0" style="--x:-38px;--y:33px;animation-delay:0.48s"/>
+<circle class="d" cx="721" cy="132" r="6.5" fill="#8fb8a0" style="--x:-146px;--y:16px;animation-delay:0.52s"/>
+<circle class="d" cx="721" cy="114" r="6.5" fill="#8fb8a0" style="--x:6px;--y:28px;animation-delay:0.56s"/>
+<circle class="d" cx="721" cy="96" r="6.5" fill="#8fb8a0" style="--x:-61px;--y:66px;animation-delay:0.60s"/>
+<circle class="d" cx="748" cy="204" r="6.5" fill="#8fb8a0" style="--x:-69px;--y:-11px;animation-delay:0.48s"/>
+<circle class="d" cx="748" cy="186" r="6.5" fill="#8fb8a0" style="--x:-38px;--y:-29px;animation-delay:0.52s"/>
+<circle class="d" cx="748" cy="168" r="6.5" fill="#8fb8a0" style="--x:-186px;--y:31px;animation-delay:0.56s"/>
+<circle class="d" cx="748" cy="150" r="6.5" fill="#8fb8a0" style="--x:-145px;--y:-3px;animation-delay:0.60s"/>
+<circle class="d" cx="748" cy="132" r="6.5" fill="#8fb8a0" style="--x:-46px;--y:2px;animation-delay:0.64s"/>
+<circle class="d" cx="748" cy="114" r="6.5" fill="#8fb8a0" style="--x:94px;--y:-63px;animation-delay:0.68s"/>
+<circle class="d" cx="775" cy="204" r="6.5" fill="#f0b65a" style="--x:-85px;--y:-94px;animation-delay:0.60s"/>
+<circle class="d" cx="775" cy="186" r="6.5" fill="#f0b65a" style="--x:-98px;--y:-25px;animation-delay:0.64s"/>
+<circle class="d" cx="775" cy="168" r="6.5" fill="#f0b65a" style="--x:-68px;--y:-131px;animation-delay:0.68s"/>
+<circle class="d" cx="775" cy="150" r="6.5" fill="#f0b65a" style="--x:-180px;--y:24px;animation-delay:0.72s"/>
+<circle class="d" cx="775" cy="132" r="6.5" fill="#f0b65a" style="--x:-160px;--y:0px;animation-delay:0.76s"/>
+<circle class="d" cx="775" cy="114" r="6.5" fill="#f0b65a" style="--x:-160px;--y:-10px;animation-delay:0.80s"/>
+<circle class="d" cx="775" cy="96" r="6.5" fill="#f0b65a" style="--x:-18px;--y:-49px;animation-delay:0.84s"/>
+<circle class="d" cx="775" cy="78" r="6.5" fill="#f0b65a" style="--x:-207px;--y:127px;animation-delay:0.88s"/>
+<circle class="d" cx="775" cy="60" r="6.5" fill="#f0b65a" style="--x:-215px;--y:24px;animation-delay:0.92s"/>
+<circle class="d" cx="802" cy="204" r="6.5" fill="#8fb8a0" style="--x:-135px;--y:-161px;animation-delay:0.72s"/>
+<circle class="d" cx="802" cy="186" r="6.5" fill="#8fb8a0" style="--x:-2px;--y:-60px;animation-delay:0.76s"/>
+<circle class="d" cx="802" cy="168" r="6.5" fill="#8fb8a0" style="--x:-39px;--y:-31px;animation-delay:0.80s"/>
+<circle class="d" cx="802" cy="150" r="6.5" fill="#8fb8a0" style="--x:-205px;--y:24px;animation-delay:0.84s"/>
+<circle class="d" cx="802" cy="132" r="6.5" fill="#8fb8a0" style="--x:-141px;--y:70px;animation-delay:0.88s"/>
+<circle class="d" cx="802" cy="114" r="6.5" fill="#8fb8a0" style="--x:-104px;--y:2px;animation-delay:0.92s"/>
+<circle class="d" cx="802" cy="96" r="6.5" fill="#8fb8a0" style="--x:-198px;--y:13px;animation-delay:0.96s"/>
+<circle class="d" cx="802" cy="78" r="6.5" fill="#8fb8a0" style="--x:-72px;--y:-45px;animation-delay:1.00s"/>
+</svg>

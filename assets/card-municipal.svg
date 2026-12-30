@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 172" role="img" aria-label="Municipal Money: Half of SA's municipalities have less than a month of cash.">
+<style>text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}</style>
+<rect x="1" y="1" width="438" height="170" rx="14" fill="#1c2823" stroke="#34493f"/>
+<text x="26" y="48" font-size="22" font-weight="700" fill="#f6f1e4">Municipal Money</text>
+<text x="26" y="80" font-size="15.5" fill="#cfdcd4">Half of SA's municipalities have</text><text x="26" y="102" font-size="15.5" fill="#cfdcd4">less than a month of cash.</text>
+<text x="26" y="142" font-size="13" fill="#8fb8a0">API · SQL · Power BI</text>
+<path d="M290 62L301 52L312 62V78H290Z" fill="#f0b65a"/><path d="M317 62L328 52L339 62V78H317Z" fill="#f0b65a"/><path d="M344 62L355 52L366 62V78H344Z" fill="#f0b65a"/><path d="M371 62L382 52L393 62V78H371Z" fill="#f0b65a"/><path d="M398 62L409 52L420 62V78H398Z" fill="#f0b65a"/><path d="M290 102L301 92L312 102V118H290Z" fill="#8fb8a0"/><path d="M317 102L328 92L339 102V118H317Z" fill="#8fb8a0"/><path d="M344 102L355 92L366 102V118H344Z" fill="#8fb8a0"/><path d="M371 102L382 92L393 102V118H371Z" fill="#8fb8a0"/><path d="M398 102L409 92L420 102V118H398Z" fill="#8fb8a0"/>
+</svg>

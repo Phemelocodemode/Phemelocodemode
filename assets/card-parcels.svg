@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 172" role="img" aria-label="Parcel Delivery: The courier that looks the worst is actually the best.">
+<style>text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}</style>
+<rect x="1" y="1" width="438" height="170" rx="14" fill="#1c2823" stroke="#34493f"/>
+<text x="26" y="48" font-size="22" font-weight="700" fill="#f6f1e4">Parcel Delivery</text>
+<text x="26" y="80" font-size="15.5" fill="#cfdcd4">The courier that looks the worst</text><text x="26" y="102" font-size="15.5" fill="#cfdcd4">is actually the best.</text>
+<text x="26" y="142" font-size="13" fill="#8fb8a0">Python · SQL Server · Power BI</text>
+<rect x="318" y="56" width="34" height="76" rx="4" fill="#8fb8a0"/><text x="335" y="48" font-size="13" text-anchor="middle" fill="#b9cfc2">6.6%</text><rect x="370" y="91" width="34" height="41" rx="4" fill="#f0b65a"/><text x="387" y="83" font-size="13" text-anchor="middle" fill="#b9cfc2">3.6%</text>
+<text x="335" y="150" font-size="12" text-anchor="middle" fill="#b9cfc2">looks</text><text x="387" y="150" font-size="12" text-anchor="middle" fill="#b9cfc2">really</text>
+</svg>
